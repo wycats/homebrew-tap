@@ -1,25 +1,25 @@
 class CutStudio < Formula
   desc "Native Cut Studio CLI, Studio HTTP server, VS Code stage manager, and recording supervisor"
   homepage "https://cut-studio.vercel.app"
-  version "0.4.1"
+  version "0.5.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/wycats/cut-studio/releases/download/v0.4.1/cut-studio-aarch64-apple-darwin.tar.xz"
-      sha256 "8bb23165a6a9575bd051fc527f59cfd878a9c20fea418a186d6032a28fb8262b"
+      url "https://github.com/wycats/cut-studio/releases/download/v0.5.0/cut-studio-aarch64-apple-darwin.tar.xz"
+      sha256 "f8658f424aa1d0eb41ba447f74c471a81a19c48de0a8c987d11d907d7c9334c7"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/wycats/cut-studio/releases/download/v0.4.1/cut-studio-x86_64-apple-darwin.tar.xz"
-      sha256 "307ad0b7d1d356d04d5d6444ff1f0c24fc1f505058a5d3d5aaa3f3c9065e8159"
+      url "https://github.com/wycats/cut-studio/releases/download/v0.5.0/cut-studio-x86_64-apple-darwin.tar.xz"
+      sha256 "d9bbc2f26f87e21369b79b9c46519fd7afa8f04437b8014e63584640e7f8e10d"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/wycats/cut-studio/releases/download/v0.4.1/cut-studio-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "31cc9b528aed27ba4363e2cd50e88946731de83f9640280cbf282b7550379c18"
+      url "https://github.com/wycats/cut-studio/releases/download/v0.5.0/cut-studio-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "d8a4b232356a26840ecc5e5eabc196f37a346392aa7b7913821f163e379a3204"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/wycats/cut-studio/releases/download/v0.4.1/cut-studio-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "f49e508f3718ce6440192cd74e2a3634cf2642ab4ab1c051d67ad596fa679563"
+      url "https://github.com/wycats/cut-studio/releases/download/v0.5.0/cut-studio-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "7f09476ebac7be2fcea8035b131976a87544774130a3222c47128088ecc59cdd"
     end
   end
   license "MIT"
